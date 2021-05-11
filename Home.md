@@ -1,1 +1,1 @@
-https://github.com/churchers/vm-bhyve.wiki.git
+https://github.com/churchers/vm-bhyve/wiki
